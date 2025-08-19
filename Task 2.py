@@ -1,0 +1,5 @@
+a=input('Enter the first name:')
+a=str(a)
+b=input('Enter the second name:')
+b=str(b)
+print("Hello,",a+b, "! Welcome to the python programm. ")
